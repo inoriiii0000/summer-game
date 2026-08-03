@@ -1,0 +1,5 @@
+[preload  storage="./data/bgimage/backroom.jpg"  ]
+[preload  storage="./data/fgimage/default/battle.png"  ]
+[preload  storage="./data/fgimage/chara/1/hibari_smilw.png"  ]
+[preload  storage="./data/fgimage/chara/2/hina_sad.png"  ]
+[return]
